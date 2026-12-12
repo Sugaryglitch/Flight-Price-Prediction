@@ -4,6 +4,8 @@ An end-to-end machine learning project that predicts flight ticket prices using 
 
 **Live demo:** https://flight-price-prediction-sugaryglitch.streamlit.app
 
+[![Flight Price Predictor app](images/app_screenshot.png)](https://flight-price-prediction-sugaryglitch.streamlit.app)
+
 ---
 ## Project Overview
 
